@@ -12,6 +12,8 @@ author_profile: true
 3. **Wang S**, Capotondi A, Karnauskas K, Sanchez S, Xu T, The Diversity of Tropical North Atlantic Warming Events is Explained by Interactions between Two Atlantic Modes of Variability (in review at *Journal of Climate*)
 4. **Wang S**, Sanchez S, Capotondi A, Karnauskas K, Human emissions shaped the apparent influence of North Atlantic variability on ENSO amplitude (in prep)
 5. Shaw J, Kamp W, **Wang S**, Bugge A, Nataraja V, Bertrand L, Energetic impacts of stratospheric aerosol injection (in prep)
+6. Li M, Cao Z, Yuan D, Gordon A, **Wang S**, Wang D, Precursory relationship between strong positive Indian Ocean Dipole and multi-year La Niña under global warming (in prep)
+
 
 ## Published Papers
 
